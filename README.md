@@ -1,6 +1,6 @@
 # MEDIX - Painel de Controle de Agendamentos (NoSQL)
 
-Este projeto é um dashboard responsivo desenvolvido para a **Sprint 4**, focado no gerenciamento de agendamentos de consultas e exames utilizando um banco de dados não-relacional (**MongoDB Atlas**)[cite: 2, 3]. A aplicação permite realizar todas as operações de CRUD diretamente na nuvem de forma dinâmica e fluida.
+Este projeto é um dashboard responsivo desenvolvido para a **Sprint 4**, focado no gerenciamento de agendamentos de consultas e exames utilizando um banco de dados não-relacional (**MongoDB Atlas**). A aplicação permite realizar todas as operações de CRUD diretamente na nuvem de forma dinâmica e fluida.
 
 ## Tecnologias Utilizadas
 
@@ -27,7 +27,7 @@ npm install
 ### 2. Iniciar o Servidor Backend
 
 ```bash
-node server.js
+npm run dev
 ```
 
 Ao iniciar, o terminal deverá exibir a seguinte mensagem confirmando o sucesso da conexão com a nuvem:
@@ -39,7 +39,7 @@ Ao iniciar, o terminal deverá exibir a seguinte mensagem confirmando o sucesso 
 
 ### 4. Abrir a Interface
 
-Com o servidor rodando em segundo plano, basta abrir o arquivo `/front/index.html` diretamente em qualquer navegador.
+Com o servidor rodando em segundo plano, basta acessar `http://localhost:3000` diretamente em qualquer navegador.
 
 ---
 
