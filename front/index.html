@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>MEDIX - Dashboard NoSQL</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>MEDIX - Painel de Controle MongoDB</h1>
+            <p>Gerenciamento de Agendamentos (Sprint 4 - NoSQL)</p>
+        </header>
+
+        <main class="main-container">
+            <div class="action-bar">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Buscar por paciente ou especialidade..." />
+                    <button id="btn-buscar">Buscar</button>
+                </div>
+                <button id="btn-abrir-modal" class="btn-primary">+ Novo Agendamento</button>
+            </div>
+
+            <section class="card-grid-container">
+                <h2>Consultas e Exames Cadastrados</h2>
+                <div id="lista-agendamentos" class="agendamentos-grid"></div>
+            </section>
+        </main>
+
+        <div id="modal-container" class="modal-overlay">
+            <div class="modal-card">
+                <div class="modal-header">
+                    <h2 id="form-title">Novo Agendamento</h2>
+                    <button id="btn-fechar-modal" class="close-x">&times;</button>
+                </div>
+
+                <form id="agendamento-form">
+                    <input type="hidden" id="edit-id" />
+
+                    <div class="form-group">
+                        <label>Nome do Paciente</label>
+                        <input type="text" id="paciente-nome" required />
+                    </div>
+                    <div class="form-group">
+                        <label>CPF do Paciente</label>
+                        <input type="text" id="paciente-cpf" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Médico profissional</label>
+                        <input type="text" id="medico-nome" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Especialidade</label>
+                        <input type="text" id="especialidade" required />
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Tipo</label>
+                            <select id="tipo">
+                                <option value="CONSULTA">CONSULTA</option>
+                                <option value="EXAME">EXAME</option>
+                                <option value="RETORNO">RETORNO</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Status</label>
+                            <select id="status">
+                                <option value="AGENDADO">AGENDADO</option>
+                                <option value="CONCLUIDO">CONCLUIDO</option>
+                                <option value="CANCELADO">CANCELADO</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" id="btn-cancelar" class="btn-secondary">Cancelar</button>
+                        <button type="submit" id="btn-salvar" class="btn-primary">Salvar no MongoDB</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>
